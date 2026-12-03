@@ -1,6 +1,6 @@
 ### Hey there! 👋
 
-I'm **Omar Hossam**, a high school student passionate about building impactful projects and turning ideas into reality. I enjoy tackling real-world problems, developing practical solutions, and delivering meaningful results through technology. I'm always eager to take on technical challenges, collaborate, and build things that make a difference.
+I'm **Omar Hossam**, a high school student passionate about building impactful projects and turning ideas into reality. I enjoy **tackling real-world problems**, developing practical solutions, and **delivering meaningful results through technology**. I'm always eager to take on **technical challenges, collaborate, and build things that make a difference.**
 
 ---
 
@@ -20,6 +20,7 @@ I'm **Omar Hossam**, a high school student passionate about building impactful p
 * **Past:**
   * [GNEC Hackathon 2026 Spring](https://gnec-hackathon-2026-spring.devpost.com/) - [CareBridge](https://github.com/omarhossam-dev/CareBridge) *Led a team of 4 teammates across different time zones!*
   * Creative Ambition local competition 2025 - [Noqta Platform](https://github.com/omarhossam-dev/noqta-platform)
+* **On my radar:** [IOI](https://ioinformatics.org/)
 
 ---
 
@@ -27,6 +28,7 @@ I'm **Omar Hossam**, a high school student passionate about building impactful p
 * [fullstackopen](https://www.fullstackopen.com) — Learning Full Stack web development from **University of Helsinki** 🇫🇮
 * [1 Million Prompt Engineer](https://dub.ai/en/omp/) — Mastering Prompt Engineering from **Dubai Future Foundation** 🇦🇪
 * [Junior Presidential Leadership Program (JPLP Egypt)](https://nta.gov.eg/junior-plp.html) — **National Training Academy (NTA)** 🇪🇬
+* [JetBrains Youth Math Club (Level 1)](https://lp.jetbrains.com/academy/youth-clubs/math/) — Learning university-prep & CS math foundations from **JetBrains** 🇪🇺
 
 ---
 
