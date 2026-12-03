@@ -1,6 +1,6 @@
 ### Hey there! 👋
 
-I'm **Omar Hossam**, an *Egyptian African ♥* high school student who loves building **social good projects** that make a real difference—even in small ways! I enjoy helping people, solving everyday problems, and choosing the **right stack for the right job** to bring ideas to life. Always excited to learn, collaborate, and build something meaningful!
+I'm **Omar Hossam**, a high school student passionate about building impactful projects and turning ideas into reality. I enjoy tackling real-world problems, developing practical solutions, and delivering meaningful results through technology. I'm always eager to take on technical challenges, collaborate, and build things that make a difference.
 
 ---
 
