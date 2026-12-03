@@ -1,6 +1,6 @@
 ### Hey there! 👋
 
-I'm Omar Hossam, an Egyptian African ♥ high school student who loves building **social good projects** that make a real difference—even in small ways! I enjoy helping people, solving everyday problems, and choosing the **right stack for the right job** to bring ideas to life. Always excited to learn, collaborate, and build something meaningful!
+I'm **Omar Hossam**, an *Egyptian African ♥* high school student who loves building **social good projects** that make a real difference—even in small ways! I enjoy helping people, solving everyday problems, and choosing the **right stack for the right job** to bring ideas to life. Always excited to learn, collaborate, and build something meaningful!
 
 ---
 
@@ -17,7 +17,9 @@ I'm Omar Hossam, an Egyptian African ♥ high school student who loves building 
 ### 🏆 Competitions & Hackathons
 
 * **Currently Participating:** [Creative Kid Award 2027 Egypt](https://www.ckp.eg) — [Mongez](https://github.com/omarhossam-dev/mongez)
-* **Past:** [GNEC Hackathon 2026 Spring](https://gnec-hackathon-2026-spring.devpost.com/) - [CareBridge](https://github.com/omarhossam-dev/CareBridge) *Led a team of 4 teammates across different time zones!*
+* **Past:**
+  * [GNEC Hackathon 2026 Spring](https://gnec-hackathon-2026-spring.devpost.com/) - [CareBridge](https://github.com/omarhossam-dev/CareBridge) *Led a team of 4 teammates across different time zones!*
+  * Creative Ambition local competition 2025 - [Noqta Platform](https://github.com/omarhossam-dev/noqta-platform)
 
 ---
 
