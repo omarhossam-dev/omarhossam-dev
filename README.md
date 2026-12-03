@@ -24,9 +24,9 @@ I'm **Omar Hossam**, an *Egyptian African ♥* high school student who loves bui
 ---
 
 ### 📚 Currently Learning
-* [fullstackopen](https://www.fullstackopen.com) — Learning Full Stack web development from University of Helsinki 🇫🇮
-* [1 Million Prompt Engineer](https://dub.ai/en/omp/) — Mastering Prompt Engineering from Dubai Future Foundation 🇦🇪
-* [Junior Presidential Leadership Program (JPLP Egypt)](https://nta.gov.eg/junior-plp.html) — National Training Academy (NTA) 🇪🇬
+* [fullstackopen](https://www.fullstackopen.com) — Learning Full Stack web development from **University of Helsinki** 🇫🇮
+* [1 Million Prompt Engineer](https://dub.ai/en/omp/) — Mastering Prompt Engineering from **Dubai Future Foundation** 🇦🇪
+* [Junior Presidential Leadership Program (JPLP Egypt)](https://nta.gov.eg/junior-plp.html) — **National Training Academy (NTA)** 🇪🇬
 
 ---
 
