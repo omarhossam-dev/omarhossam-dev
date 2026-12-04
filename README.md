@@ -5,7 +5,7 @@ I'm **Omar Hossam**, an *Egyptian African* high school student passionate about 
 ---
 
 ### 🛠️ Tech Stack & Tools
-* **Languages:** JavaScript, Python, C++, SQL
+* **Languages:** JavaScript, Python, SQL
 * **Frontend:** React.js, Vue.js, Tailwind CSS
 * **Database:** Dexie.js, SQLite
 * **Version Control:** Git, GitHub
