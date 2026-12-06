@@ -31,7 +31,7 @@ I'm **Omar Hossam**, an *Egyptian African* high school student passionate about 
 ---
 
 ### 🚀 Projects I'm Building
-* **[Mongez](https://github.com/omarhossam-dev/mongez):** Track focus time, organize goals, and manage your daily tasks and mistakes without needing an internet connection or sign-in. ![Hackatime coding time](https://hackatime.hackclub.com/api/v1/badge/U0BGJUTTVK3/omarhossam-dev/mongez)
+* **[Mongez](https://github.com/omarhossam-dev/mongez):** Track focus time, organize goals, and manage your daily tasks and mistakes without needing an internet connection or sign-in. ![Hackatime coding time](https://hackatime.hackclub.com/api/v1/badge/U0BGJUTTVK3/omarhossam-dev/mongez?cacheSeconds=3600)
 
 ---
 
