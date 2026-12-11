@@ -1,6 +1,6 @@
 ### Hey there! 👋
 
-I'm **Omar Hossam**, an *Egyptian African* high school student passionate about building impactful projects and turning ideas into reality. I enjoy **tackling real-world problems**, developing practical solutions, and **delivering meaningful results through technology**. I'm always eager to take on **technical challenges, collaborate, and build things that make a difference.**
+I'm **Omar Hossam**, a high school student passionate about building impactful projects and turning ideas into reality. I enjoy **tackling real-world problems**, developing practical solutions, and **delivering meaningful results through technology**. I'm always eager to take on **technical challenges, collaborate, and build things that make a difference.**
 
 ---
 
@@ -16,7 +16,7 @@ I'm **Omar Hossam**, an *Egyptian African* high school student passionate about 
 
 ### 🏆 Competitions & Hackathons
 
-* **Currently Participating:** [Creative Kid Award 2027 Egypt](https://www.ckp.eg) — [Mongez](https://github.com/omarhossam-dev/mongez)
+* **Currently Participating:** [Creative Kid Award 2027 Egypt](https://www.ckp.eg) — [Tatawwa Egypt](https://github.com/omarhossam-dev/tatawwa-egypt)
 * **Past:**
   * [GNEC Hackathon 2026 Spring](https://gnec-hackathon-2026-spring.devpost.com/) - [CareBridge](https://github.com/omarhossam-dev/CareBridge) *Led a team of 4 teammates across different time zones!*
   * Creative Ambition local competition 2025 - [Noqta Platform](https://github.com/omarhossam-dev/noqta-platform)
@@ -31,7 +31,8 @@ I'm **Omar Hossam**, an *Egyptian African* high school student passionate about 
 ---
 
 ### 🚀 Projects I'm Building
-* **[Mongez](https://github.com/omarhossam-dev/mongez):** Track focus time, organize goals, and manage your daily tasks and mistakes without needing an internet connection or sign-in. ![Hackatime coding time](https://hackatime.hackclub.com/api/v1/badge/U0BGJUTTVK3/omarhossam-dev/mongez?cacheSeconds=3600)
+* **[Mongez](https://github.com/omarhossam-dev/mongez):** Track focus time, organize goals, and manage your daily tasks and mistakes without needing an internet connection or sign-in. ![Hackatime coding time](https://hackatime.hackclub.com/api/v1/badge/U0BGJUTTVK3/omarhossam-dev/mongez)
+* **[Tatawwa Egypt](https://github.com/omarhossam-dev/tatawwa-egypt)** ![Hackatime coding time](https://hackatime.hackclub.com/api/v1/badge/U0BGJUTTVK3/repo/omarhossam-dev/tatawwa-egypt)
 
 ---
 
