@@ -6,7 +6,7 @@ I'm **Omar Hossam**, a high school student passionate about building impactful p
 
 ### 🛠️ Tech Stack & Tools
 * **Languages:** TypeScript, JavaScript, Python, SQL
-* **Frontend:** React.js, Vue.js, Tailwind CSS
+* **Frontend:** Next.js, React.js, Vue.js, Tailwind CSS
 * **Database:** Dexie.js, SQLite
 * **Version Control:** Git, GitHub
 * **Operating Systems:** Windows 10, Linux (Debian based)
@@ -33,6 +33,8 @@ I'm **Omar Hossam**, a high school student passionate about building impactful p
 ### 🚀 Projects I'm Building
 * **[Mongez](https://github.com/omarhossam-dev/mongez):** Track focus time, organize goals, and manage your daily tasks and mistakes without needing an internet connection or sign-in. ![Hackatime coding time](https://hackatime.hackclub.com/api/v1/badge/U0BGJUTTVK3/omarhossam-dev/mongez)
 * **[Tatawwa Egypt](https://github.com/omarhossam-dev/tatawwa-egypt)** ![Hackatime coding time](https://hackatime.hackclub.com/api/v1/badge/U0BGJUTTVK3/repo/omarhossam-dev/tatawwa-egypt)
+
+![Hackatime Stats](https://github-readme-stats.hackclub.dev/api/wakatime?username=58606&api_domain=hackatime.hackclub.com&theme=dracula&custom_title=Hackatime+Stats&layout=compact&cache_seconds=0&langs_count=8)
 
 ---
 
