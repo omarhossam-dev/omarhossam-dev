@@ -1,46 +1,53 @@
-### Hey there! 👋
+### Hey there! 👋 I'm Omar Hossam
 
-I'm **Omar Hossam**, a high school student passionate about building impactful projects and turning ideas into reality. I enjoy **tackling real-world problems**, developing practical solutions, and **delivering meaningful results through technology**. I'm always eager to take on **technical challenges, collaborate, and build things that make a difference.**
+I'm a 17-year-old **Full-Stack Developer**, **Competitive Programmer**, and **JPLP Fellow** from Egypt 🇪🇬 passionate about building privacy-first, real-world web applications that solve meaningful problems.
+
+🌐 **Portfolio:** [omarhossam.dev](https://omarhossam.dev) • 📧 **Email:** [omar@omarhossam.dev](mailto:omar@omarhossam.dev)
 
 ---
 
 ### 🛠️ Tech Stack & Tools
-* **Languages:** TypeScript, JavaScript, Python, SQL
-* **Frontend:** Next.js, React.js, Vue.js, Tailwind CSS
-* **Database:** Dexie.js, SQLite
-* **Version Control:** Git, GitHub
-* **Operating Systems:** Windows 10, Linux (Debian based)
-* **Jamstack:** 11ty, Decap CMS
+- **Languages:** TypeScript, JavaScript, Python, SQL, C++ *(Competitive Programming)*
+- **Frontend:** Next.js (App Router), React.js, Vue.js, Tailwind CSS (v3), 11ty
+- **Backend, Auth & ORMs:** Node.js, Drizzle ORM, Better Auth, Firebase
+- **Databases & Storage:** Turso (libSQL), SQLite, Dexie.js, ImageKit
+- **Testing & Tooling:** Vitest, React Testing Library, pnpm, Git, GitHub
+- **Deployment & OS:** Vercel, Netlify, Linux (Debian-based), Windows
 
 ---
 
-### 🏆 Competitions & Hackathons
-
-* **Currently Participating:** [Creative Kid Award 2027 Egypt](https://www.ckp.eg) — [Tatawwa Egypt](https://github.com/omarhossam-dev/tatawwa-egypt)
-* **Past:**
-  * [GNEC Hackathon 2026 Spring](https://gnec-hackathon-2026-spring.devpost.com/) - [CareBridge](https://github.com/omarhossam-dev/CareBridge) *Led a team of 4 teammates across different time zones!*
-  * Creative Ambition local competition 2025 - [Noqta Platform](https://github.com/omarhossam-dev/noqta-platform)
+### 🏆 Competitions, Leadership & Hackathons
+- **Currently Participating:**
+  - 🏆 **[Creative Kid Award 2027 (CKP Egypt)](https://www.ckp.eg)** — Building **[Tatawwa Egypt](https://github.com/omarhossam-dev/tatawwa-egypt)**
+  - 🏛️ **[Junior Presidential Leadership Program (JPLP)](https://nta.gov.eg/junior-plp.html)** — National Training Academy (NTA) 🇪🇬
+- **Past:**
+  - 🌍 **[GNEC Hackathon 2026 Spring](https://gnec-hackathon-2026-spring.devpost.com/)** — Built **[CareBridge](https://github.com/omarhossam-dev/CareBridge)**: *Led an international team of 5 students across 4 countries & time zones (Egypt, India, Pakistan, Singapore) to ship a privacy-first healthcare donation MVP.*
+  - 💡 **Creative Ambition Competition 2025** — Built **[Noqta Platform](https://github.com/omarhossam-dev/noqta-platform)**
+- **On Radar:**
+  - 🇪🇬 **NOI (Egyptian Olympiad in Informatics)** — Training in algorithms & data structures (Road to IOI)
 
 ---
 
 ### 📚 Currently Learning
-* [fullstackopen](https://www.fullstackopen.com) — Learning Full Stack web development from **University of Helsinki** 🇫🇮
-* [1 Million Prompt Engineer](https://dub.ai/en/omp/) — Mastering Prompt Engineering from **Dubai Future Foundation** 🇦🇪
-* [Junior Presidential Leadership Program (JPLP Egypt)](https://nta.gov.eg/junior-plp.html) — **National Training Academy (NTA)** 🇪🇬
+- 🇫🇮 **[Full Stack Open](https://www.fullstackopen.com)** — Modern Full-Stack Web Development (*University of Helsinki*)
+- 🇦🇪 **[1 Million Prompt Engineers](https://dub.ai/en/omp/)** — AI & Prompt Engineering (*Dubai Future Foundation*)
+- 🏛️ **[Junior Presidential Leadership Program (JPLP)](https://nta.gov.eg/junior-plp.html)** — Youth Leadership & Strategy (*National Training Academy*)
 
 ---
 
-### 🚀 Projects I'm Building
-* **[Mongez](https://github.com/omarhossam-dev/mongez):** Track focus time, organize goals, and manage your daily tasks and mistakes without needing an internet connection or sign-in. ![Hackatime coding time](https://hackatime.hackclub.com/api/v1/badge/U0BGJUTTVK3/omarhossam-dev/mongez)
-* **[Tatawwa Egypt](https://github.com/omarhossam-dev/tatawwa-egypt)** ![Hackatime coding time](https://hackatime.hackclub.com/api/v1/badge/U0BGJUTTVK3/repo/omarhossam-dev/tatawwa-egypt)
+### 🚀 Featured Projects
+- **[Tatawwa Egypt](https://github.com/omarhossam-dev/tatawwa-egypt)** — Connecting youth and volunteers across Egypt *(CKP 2027 Entry)*  
+- **[CareBridge](https://github.com/omarhossam-dev/CareBridge)** — Privacy-first healthcare donation platform connecting verified hospitals, patients, and global donors without exploiting patient identities *(UNSDG #3)*.
+- **[Mongez](https://github.com/omarhossam-dev/mongez)** — Offline-first productivity app to track focus time, organize goals, and log daily tasks without needing an internet connection or sign-in.  
 
 ![Hackatime Stats](https://github-readme-stats.hackclub.dev/api/wakatime?username=58606&api_domain=hackatime.hackclub.com&theme=dracula&custom_title=Hackatime+Stats&layout=compact&cache_seconds=0&langs_count=8)
 
 ---
 
 ### 🌐 Connect With Me
-* **LinkedIn:** [omarhossamdev](https://www.linkedin.com/in/omarhossamdev)
-* **Facebook:** [omarhossamdev](https://www.facebook.com/omarhossamdev)
-* **Hackatime:** [omarhossam-dev](https://hackatime.hackclub.com/@omarhossam-dev)
-* **Dev.to:** [omarhossam-dev](https://www.dev.to/omarhossam-dev)
-* **Mail:** [omarhossam50@proton.me](mailto:omarhossam50@proton.me)
+- **Website:** [omarhossam.dev](https://omarhossam.dev)
+- **Email:** [omar@omarhossam.dev](mailto:omar@omar@omarhossam.dev)
+- **LinkedIn:** [omarhossamdev](https://www.linkedin.com/in/omarhossamdev)
+- **Facebook:** [omarhossamdev](https://www.facebook.com/omarhossamdev)
+- **Dev.to:** [omarhossam-dev](https://www.dev.to/omarhossam-dev)
+- **Hackatime:** [omarhossam-dev](https://hackatime.hackclub.com/@omarhossam-dev)
