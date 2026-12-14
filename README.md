@@ -2,7 +2,7 @@
 
 I'm a 17-year-old **Full-Stack Developer**, **Competitive Programmer**, and **JPLP Fellow** from Egypt 🇪🇬 passionate about building privacy-first, real-world web applications that solve meaningful problems.
 
-🌐 **Portfolio:** [omarhossam.dev](https://omarhossam.dev) • 📧 **Email:** [omar@omarhossam.dev](mailto:omar@omarhossam.dev)
+🌐 **Portfolio:** [omarhossam.dev](https://omarhossam.dev) • 📧 **Email:** [omarhossam50@proton.me](mailto:omarhossam50@proton.me)
 
 ---
 
