@@ -7,9 +7,10 @@ I'm a 17-year-old **Full-Stack Developer**, **Competitive Programmer**, and **JP
 ---
 
 ### 🛠️ Tech Stack & Tools
-- **Languages:** TypeScript, JavaScript, Python, SQL, C++ *(Competitive Programming)*
-- **Frontend:** Next.js (App Router), React.js, Vue.js, Tailwind CSS (v3), 11ty
-- **Backend, Auth & ORMs:** Node.js, Drizzle ORM, Better Auth, Firebase
+- **Languages:** TypeScript, JavaScript, Python, SQL
+- **Frontend:** Next.js (App Router), React.js, Vue.js, Tailwind CSS (v3)
+- **Jamstack:** 11ty + Decap/Sveltia CMS
+- **Backend, Auth & ORMs:** Node.js, Drizzle ORM, Better Auth
 - **Databases & Storage:** Turso (libSQL), SQLite, Dexie.js, ImageKit
 - **Testing & Tooling:** Vitest, React Testing Library, pnpm, Git, GitHub
 - **Deployment & OS:** Vercel, Netlify, Linux (Debian-based), Windows
@@ -23,8 +24,6 @@ I'm a 17-year-old **Full-Stack Developer**, **Competitive Programmer**, and **JP
 - **Past:**
   - 🌍 **[GNEC Hackathon 2026 Spring](https://gnec-hackathon-2026-spring.devpost.com/)** — Built **[CareBridge](https://github.com/omarhossam-dev/CareBridge)**: *Led an international team of 5 students across 4 countries & time zones (Egypt, India, Pakistan, Singapore) to ship a privacy-first healthcare donation MVP.*
   - 💡 **Creative Ambition Competition 2025** — Built **[Noqta Platform](https://github.com/omarhossam-dev/noqta-platform)**
-- **On Radar:**
-  - 🇪🇬 **NOI (Egyptian Olympiad in Informatics)** — Training in algorithms & data structures (Road to IOI)
 
 ---
 
