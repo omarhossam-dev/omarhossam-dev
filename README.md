@@ -46,7 +46,8 @@ I'm a 17-year-old **Full-Stack Developer**, **Competitive Programmer**, and **JP
 ### 🌐 Connect With Me
 - **Website:** [omarhossam.dev](https://omarhossam.dev)
 - **Email:** [omar@omarhossam.dev](mailto:omar@omar@omarhossam.dev)
-- **LinkedIn:** [omarhossamdev](https://www.linkedin.com/in/omarhossamdev)
+- **LinkedIn:** [omarhossam-dev](https://www.linkedin.com/in/omarhossam-dev)
 - **Facebook:** [omarhossamdev](https://www.facebook.com/omarhossamdev)
+- **Devpost:** [omarhossam-dev](https://devpost.com/omarhossam-dev)
 - **Dev.to:** [omarhossam-dev](https://www.dev.to/omarhossam-dev)
 - **Hackatime:** [omarhossam-dev](https://hackatime.hackclub.com/@omarhossam-dev)
